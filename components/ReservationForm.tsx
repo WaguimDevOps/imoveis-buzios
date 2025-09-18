@@ -105,7 +105,8 @@ Aguardo retorno. Obrigado!`
                   mode="single"
                   selected={checkOut}
                   onSelect={setCheckOut}
-                  disabled={(date) => date < new Date() || (checkIn && date <= checkIn)}
+                  disabled={(date: Date) => date < new Date() || (checkIn ? date <= checkIn : false)}
+
                   initialFocus
                 />
               </PopoverContent>
